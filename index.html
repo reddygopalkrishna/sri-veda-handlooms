@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore sarees, dress materials and dupattas in the Sri Veda Handlooms catalogue concept, inspired by Mangalagiri.">
+  <meta name="description" content="Explore Mangalagiri handlooms, pattu sarees and cotton sarees in the Sri Veda Handlooms catalogue concept.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f8f2e9">
   <title>Sri Veda Handlooms | Mangalagiri</title>
   <link rel="icon" href="assets/veda-mark.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="script.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="script.js?v=3" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -33,7 +33,7 @@
       <div class="hero-copy">
         <p class="eyebrow">Mangalagiri, Andhra Pradesh</p>
         <h1 id="hero-title">The art of<br><em>Mangalagiri.</em></h1>
-        <p class="hero-description">Explore sarees, dress materials and dupattas inspired by Mangalagiri’s fine weaves and distinctive borders.</p>
+        <p class="hero-description">Explore Mangalagiri handlooms, from pattu sarees with woven checks to printed cotton sarees.</p>
         <a class="button button-primary" href="#collection">Explore the collection</a>
       </div>
       <div class="hero-visual">
@@ -48,17 +48,14 @@
       </div>
 
       <div class="category-options" role="group" aria-label="Browse by category">
+        <button type="button" class="category-card" data-category="handlooms" aria-pressed="false">
+          <img src="assets/sage-weave.webp" width="504" height="730" alt="" loading="lazy"><span class="category-label"><small>Mangalagiri</small> <strong>Handlooms</strong></span>
+        </button>
+        <button type="button" class="category-card" data-category="pattu" aria-pressed="false">
+          <img src="assets/pattu-checks.webp" width="504" height="730" alt="" loading="lazy"><span class="category-label"><small>Mangalagiri</small> <strong>Pattu Sarees</strong></span>
+        </button>
         <button type="button" class="category-card" data-category="cotton" aria-pressed="false">
-          <img src="assets/rosewood.webp" width="504" height="730" alt="" loading="lazy"><span>Cotton sarees</span>
-        </button>
-        <button type="button" class="category-card" data-category="silk-cotton" aria-pressed="false">
-          <img src="assets/ivory-wine.webp" width="504" height="730" alt="" loading="lazy"><span>Silk-cotton sarees</span>
-        </button>
-        <button type="button" class="category-card" data-category="dress" aria-pressed="false">
-          <img src="assets/sage-weave.webp" width="504" height="730" alt="" loading="lazy"><span>Dress materials</span>
-        </button>
-        <button type="button" class="category-card" data-category="dupatta" aria-pressed="false">
-          <img src="assets/rust-zari.webp" width="504" height="730" alt="" loading="lazy"><span>Dupattas</span>
+          <img src="assets/digital-print.webp" width="504" height="730" alt="" loading="lazy"><span class="category-label"><small>Mangalagiri</small> <strong>Cotton Sarees</strong></span>
         </button>
       </div>
 
@@ -66,21 +63,27 @@
         <div class="catalogue-top">
           <div>
             <h3 id="catalogue-title">All styles</h3>
-            <p id="catalogue-count" class="catalogue-count" aria-live="polite"></p>
+            <p class="catalogue-count"><span id="catalogue-count" aria-live="polite"></span> <span aria-hidden="true">·</span> <span id="price-note">Sample prices</span></p>
           </div>
-          <label class="sort-control"><span class="visually-hidden">Sort catalogue</span>
-            <select id="catalogue-sort">
-              <option value="featured">Featured</option>
-              <option value="low">Price: Low to high</option>
-              <option value="high">Price: High to low</option>
-            </select>
-          </label>
+          <div class="catalogue-controls">
+            <label><span class="visually-hidden">Choose a category</span>
+              <select id="catalogue-category">
+                <option value="all">All styles</option>
+                <option value="handlooms">Handlooms</option>
+                <option value="pattu">Pattu Sarees</option>
+                <option value="cotton">Cotton Sarees</option>
+              </select>
+            </label>
+            <label><span class="visually-hidden">Sort catalogue</span>
+              <select id="catalogue-sort">
+                <option value="featured">Featured</option>
+                <option value="low">Price: Low to high</option>
+                <option value="high">Price: High to low</option>
+              </select>
+            </label>
+          </div>
         </div>
-        <div class="catalogue-guidance">
-          <p id="collection-note">Illustrative products and prices. Ask the shop for current stock and pricing.</p>
-          <button type="button" class="text-button" id="reset-category" hidden>View all styles</button>
-        </div>
-        <div class="collection-grid" id="product-grid" aria-describedby="collection-note"></div>
+        <div class="collection-grid" id="product-grid" aria-describedby="price-note"></div>
         <noscript><p class="collection-note">Enable JavaScript to browse the catalogue or visit the Instagram profile for the current collection.</p></noscript>
       </div>
     </section>
@@ -132,10 +135,9 @@
       <div class="detail-copy">
         <p class="eyebrow" id="detail-category"></p>
         <h2 id="detail-title"></h2>
-        <p id="detail-price" class="detail-price"></p>
+        <p class="detail-price"><span id="detail-price"></span> <small>Sample price</small></p>
         <p id="detail-description"></p>
         <dl class="detail-facts"><div><dt>Colour</dt><dd id="detail-colour"></dd></div><div><dt>Fabric</dt><dd id="detail-fabric"></dd></div></dl>
-        <p class="detail-note">Illustrative price. Check with the shop for current pricing and availability.</p>
         <button class="button button-primary" type="button" id="detail-enquiry">Prepare an enquiry</button>
       </div>
     </div>

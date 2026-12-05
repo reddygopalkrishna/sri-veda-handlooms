@@ -16,7 +16,7 @@ Open `http://localhost:4178`. The page uses plain HTML, CSS and JavaScript. It d
 
 The repository can publish from the root of the `main` branch. Keep `.nojekyll` and use relative asset paths so the site also works at a project URL.
 
-The catalogue supports four categories and sorting by price. Products, descriptions and illustrative INR prices live in `script.js`. The enquiry button copies a category- and colour-specific message on the visitor’s device. The Instagram link opens the supplied public profile. The site is a static showcase without checkout or customer data collection.
+The catalogue uses the three category names supplied from the shop's WhatsApp Business listing: Mangalagiri Handlooms, Mangalagiri Pattu Sarees and Mangalagiri Cotton Sarees. Visitors can sort by price and prepare a style-specific enquiry. Products, descriptions and illustrative INR prices live in `script.js`. The site is a static showcase without checkout or customer data collection.
 
 ## Credits
 
