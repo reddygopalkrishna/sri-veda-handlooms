@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A Sri Veda Handlooms storefront concept, inspired by the textiles of Mangalagiri.">
+  <meta name="description" content="Explore sarees, dress materials and dupattas in the Sri Veda Handlooms catalogue concept, inspired by Mangalagiri.">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#f8f2e9">
   <title>Sri Veda Handlooms | Mangalagiri</title>
@@ -33,7 +33,7 @@
       <div class="hero-copy">
         <p class="eyebrow">Mangalagiri, Andhra Pradesh</p>
         <h1 id="hero-title">The art of<br><em>Mangalagiri.</em></h1>
-        <p class="hero-description">Explore Mangalagiri sarees through rich colours, finely woven borders and textures that feel as good as they look.</p>
+        <p class="hero-description">Explore sarees, dress materials and dupattas inspired by Mangalagiri’s fine weaves and distinctive borders.</p>
         <a class="button button-primary" href="#collection">Explore the collection</a>
       </div>
       <div class="hero-visual">
@@ -43,40 +43,46 @@
 
     <section class="collection site-width" id="collection" aria-labelledby="collection-title">
       <div class="section-heading collection-heading">
-        <div>
-          <p class="eyebrow">Collection</p>
-          <h2 id="collection-title">A study in colour</h2>
-        </div>
-        <fieldset class="filters" aria-label="Filter the collection by colour">
-          <legend class="visually-hidden">Colour</legend>
-          <label><input type="radio" name="colour" value="all" checked><span>All</span></label>
-          <label><input type="radio" name="colour" value="warm"><span>Warm tones</span></label>
-          <label><input type="radio" name="colour" value="cool"><span>Cool tones</span></label>
-        </fieldset>
+        <p class="eyebrow">Collection</p>
+        <h2 id="collection-title">Find your weave</h2>
       </div>
 
-      <div class="collection-grid">
-        <article class="product" data-tone="warm">
-          <button class="product-image" data-product="rosewood" aria-label="View Rosewood saree details">
-            <img src="assets/rosewood.webp" width="504" height="730" loading="lazy" alt="Folded wine-red fabric with a woven gold border">
-          </button>
-          <div class="product-caption"><div><p class="colour-name">Wine red</p><h3>Rosewood</h3></div><button class="text-button" data-product="rosewood">View details</button></div>
-        </article>
-        <article class="product" data-tone="warm">
-          <button class="product-image" data-product="turmeric" aria-label="View Turmeric saree details">
-            <img src="assets/turmeric.webp" width="504" height="730" loading="lazy" alt="Turmeric-yellow woven fabric folded in soft layers">
-          </button>
-          <div class="product-caption"><div><p class="colour-name">Warm ochre</p><h3>Turmeric</h3></div><button class="text-button" data-product="turmeric">View details</button></div>
-        </article>
-        <article class="product" data-tone="cool">
-          <button class="product-image" data-product="peacock" aria-label="View Peacock saree details">
-            <img src="assets/peacock.webp" width="504" height="730" loading="lazy" alt="Deep teal woven fabric with a muted gold border">
-          </button>
-          <div class="product-caption"><div><p class="colour-name">Deep teal</p><h3>Peacock</h3></div><button class="text-button" data-product="peacock">View details</button></div>
-        </article>
+      <div class="category-options" role="group" aria-label="Browse by category">
+        <button type="button" class="category-card" data-category="cotton" aria-pressed="false">
+          <img src="assets/rosewood.webp" width="504" height="730" alt="" loading="lazy"><span>Cotton sarees</span>
+        </button>
+        <button type="button" class="category-card" data-category="silk-cotton" aria-pressed="false">
+          <img src="assets/ivory-wine.webp" width="504" height="730" alt="" loading="lazy"><span>Silk-cotton sarees</span>
+        </button>
+        <button type="button" class="category-card" data-category="dress" aria-pressed="false">
+          <img src="assets/sage-weave.webp" width="504" height="730" alt="" loading="lazy"><span>Dress materials</span>
+        </button>
+        <button type="button" class="category-card" data-category="dupatta" aria-pressed="false">
+          <img src="assets/rust-zari.webp" width="504" height="730" alt="" loading="lazy"><span>Dupattas</span>
+        </button>
       </div>
-      <p id="collection-note" class="collection-note">Illustrative styles. Check the Instagram profile for the current collection.</p>
-      <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
+
+      <div class="catalogue" id="catalogue" aria-labelledby="catalogue-title" tabindex="-1">
+        <div class="catalogue-top">
+          <div>
+            <h3 id="catalogue-title">All styles</h3>
+            <p id="catalogue-count" class="catalogue-count" aria-live="polite"></p>
+          </div>
+          <label class="sort-control"><span class="visually-hidden">Sort catalogue</span>
+            <select id="catalogue-sort">
+              <option value="featured">Featured</option>
+              <option value="low">Price: Low to high</option>
+              <option value="high">Price: High to low</option>
+            </select>
+          </label>
+        </div>
+        <div class="catalogue-guidance">
+          <p id="collection-note">Illustrative products and prices. Ask the shop for current stock and pricing.</p>
+          <button type="button" class="text-button" id="reset-category" hidden>View all styles</button>
+        </div>
+        <div class="collection-grid" id="product-grid" aria-describedby="collection-note"></div>
+        <noscript><p class="collection-note">Enable JavaScript to browse the catalogue or visit the Instagram profile for the current collection.</p></noscript>
+      </div>
     </section>
 
     <section class="weave" id="weave" aria-labelledby="weave-title">
@@ -114,7 +120,7 @@
   <footer class="site-footer">
     <div class="site-width footer-inner">
       <a class="wordmark" href="#top" aria-label="Sri Veda Handlooms home"><span class="woven-mark" aria-hidden="true"></span><span>Sri Veda <small>HANDLOOMS</small></span></a>
-      <p>Independent website concept. Images are illustrative.</p>
+      <p>Independent website concept. Images and prices are illustrative.</p>
       <a class="text-link" href="https://www.instagram.com/sriveda_handlooms_mangalagiri/" target="_blank" rel="noopener noreferrer">Instagram profile</a>
     </div>
   </footer>
@@ -124,13 +130,28 @@
       <button class="close-dialog" type="button" aria-label="Close details" autofocus>×</button>
       <img id="detail-image" alt="" width="504" height="730">
       <div class="detail-copy">
-        <p class="eyebrow" id="detail-colour"></p>
+        <p class="eyebrow" id="detail-category"></p>
         <h2 id="detail-title"></h2>
+        <p id="detail-price" class="detail-price"></p>
         <p id="detail-description"></p>
-        <p class="detail-note">Illustrative style. Ask about similar pieces in the current collection.</p>
+        <dl class="detail-facts"><div><dt>Colour</dt><dd id="detail-colour"></dd></div><div><dt>Fabric</dt><dd id="detail-fabric"></dd></div></dl>
+        <p class="detail-note">Illustrative price. Check with the shop for current pricing and availability.</p>
         <button class="button button-primary" type="button" id="detail-enquiry">Prepare an enquiry</button>
       </div>
     </div>
   </dialog>
+
+  <template id="product-template">
+    <article class="product">
+      <button type="button" class="product-card" aria-haspopup="dialog">
+        <span class="product-image"><img alt="" width="504" height="730" loading="lazy"></span>
+        <span class="product-caption">
+          <span class="product-kind"></span>
+          <span class="product-line"><span class="product-name"></span><span class="product-price"></span></span>
+          <span class="product-detail-label">View details</span>
+        </span>
+      </button>
+    </article>
+  </template>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Sri Veda Handlooms
 
-An independent storefront concept for Sri Veda Handlooms, Mangalagiri. The saree visuals are original illustrations generated for this concept. Use the business’s approved photographs, product information and contact details for an official storefront.
+An independent storefront concept for Sri Veda Handlooms, Mangalagiri. Product photographs and prices are illustrative. Replace them with the business’s approved photographs, inventory and prices for an official storefront.
 
 ## Preview locally
 
@@ -16,7 +16,7 @@ Open `http://localhost:4178`. The page uses plain HTML, CSS and JavaScript. It d
 
 The repository can publish from the root of the `main` branch. Keep `.nojekyll` and use relative asset paths so the site also works at a project URL.
 
-The concept has no checkout, stock, prices, tracking or customer data collection. The enquiry button copies a message on the visitor’s device. The Instagram link opens the supplied public profile.
+The catalogue supports four categories and sorting by price. Products, descriptions and illustrative INR prices live in `script.js`. The enquiry button copies a category- and colour-specific message on the visitor’s device. The Instagram link opens the supplied public profile. The site is a static showcase without checkout or customer data collection.
 
 ## Credits
 
