@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Sri Veda Handlooms storefront concept, inspired by the textiles of Mangalagiri.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f8f2e9">
+  <title>Sri Veda Handlooms | Mangalagiri</title>
+  <link rel="icon" href="assets/veda-mark.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top" aria-label="Sri Veda Handlooms home">
+        <span class="woven-mark" aria-hidden="true"></span>
+        <span>Sri Veda <small>HANDLOOMS</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#collection">Collection</a>
+        <a href="#weave">The weave</a>
+        <a href="#enquiry">Enquire</a>
+      </nav>
+      <a class="header-social" href="https://www.instagram.com/sriveda_handlooms_mangalagiri/" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero site-width" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Mangalagiri, Andhra Pradesh</p>
+        <h1 id="hero-title">The art of<br><em>Mangalagiri.</em></h1>
+        <p class="hero-description">Explore Mangalagiri sarees through rich colours, finely woven borders and textures that feel as good as they look.</p>
+        <a class="button button-primary" href="#collection">Explore the collection</a>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/mangalagiri-hero.webp" width="1536" height="1024" fetchpriority="high" alt="A woman in a wine-red saree with a woven gold border, standing in a sunlit courtyard">
+      </div>
+    </section>
+
+    <section class="collection site-width" id="collection" aria-labelledby="collection-title">
+      <div class="section-heading collection-heading">
+        <div>
+          <p class="eyebrow">Collection</p>
+          <h2 id="collection-title">A study in colour</h2>
+        </div>
+        <fieldset class="filters" aria-label="Filter the collection by colour">
+          <legend class="visually-hidden">Colour</legend>
+          <label><input type="radio" name="colour" value="all" checked><span>All</span></label>
+          <label><input type="radio" name="colour" value="warm"><span>Warm tones</span></label>
+          <label><input type="radio" name="colour" value="cool"><span>Cool tones</span></label>
+        </fieldset>
+      </div>
+
+      <div class="collection-grid">
+        <article class="product" data-tone="warm">
+          <button class="product-image" data-product="rosewood" aria-label="View Rosewood saree details">
+            <img src="assets/rosewood.webp" width="504" height="730" loading="lazy" alt="Folded wine-red fabric with a woven gold border">
+          </button>
+          <div class="product-caption"><div><p class="colour-name">Wine red</p><h3>Rosewood</h3></div><button class="text-button" data-product="rosewood">View details</button></div>
+        </article>
+        <article class="product" data-tone="warm">
+          <button class="product-image" data-product="turmeric" aria-label="View Turmeric saree details">
+            <img src="assets/turmeric.webp" width="504" height="730" loading="lazy" alt="Turmeric-yellow woven fabric folded in soft layers">
+          </button>
+          <div class="product-caption"><div><p class="colour-name">Warm ochre</p><h3>Turmeric</h3></div><button class="text-button" data-product="turmeric">View details</button></div>
+        </article>
+        <article class="product" data-tone="cool">
+          <button class="product-image" data-product="peacock" aria-label="View Peacock saree details">
+            <img src="assets/peacock.webp" width="504" height="730" loading="lazy" alt="Deep teal woven fabric with a muted gold border">
+          </button>
+          <div class="product-caption"><div><p class="colour-name">Deep teal</p><h3>Peacock</h3></div><button class="text-button" data-product="peacock">View details</button></div>
+        </article>
+      </div>
+      <p id="collection-note" class="collection-note">Illustrative styles. Check the Instagram profile for the current collection.</p>
+      <p class="visually-hidden" id="filter-status" aria-live="polite"></p>
+    </section>
+
+    <section class="weave" id="weave" aria-labelledby="weave-title">
+      <div class="weave-inner site-width">
+        <img src="assets/the-weave.webp" width="1080" height="720" loading="lazy" alt="Burgundy threads stretched across a wooden handloom">
+        <div class="weave-copy">
+          <p class="eyebrow">The weave</p>
+          <h2 id="weave-title">Distinctive at the border</h2>
+          <p>Fine cotton and bold colours set Mangalagiri textiles apart. Look closer at the borders and you’ll see where the warp threads carry the design, often with zari accents.</p>
+          <a class="text-link" href="https://guntur.ap.gov.in/odop2023/" target="_blank" rel="noopener noreferrer">Read about the Mangalagiri tradition</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="enquiry" id="enquiry" aria-labelledby="enquiry-title">
+      <div class="enquiry-inner site-width">
+        <div>
+          <p class="eyebrow">Enquiries</p>
+          <h2 id="enquiry-title">Found a colour you like?</h2>
+          <p>Copy a short enquiry, then paste it into an Instagram message to ask about similar styles, prices or availability.</p>
+          <address>Tenali Road, Mangalagiri <span aria-hidden="true">·</span> <a href="tel:+919143775588">+91 9143 775588</a></address>
+        </div>
+        <div class="enquiry-actions">
+          <div class="enquiry-buttons">
+            <button class="button button-light" type="button" id="copy-enquiry">Copy enquiry</button>
+            <a class="button button-outline" href="https://www.instagram.com/sriveda_handlooms_mangalagiri/" target="_blank" rel="noopener noreferrer">Open Instagram</a>
+          </div>
+          <p class="status" id="copy-status" role="status"></p>
+          <label id="copy-fallback" class="fallback" hidden>Enquiry text<textarea id="copy-message" rows="4" readonly></textarea></label>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-width footer-inner">
+      <a class="wordmark" href="#top" aria-label="Sri Veda Handlooms home"><span class="woven-mark" aria-hidden="true"></span><span>Sri Veda <small>HANDLOOMS</small></span></a>
+      <p>Independent website concept. Images are illustrative.</p>
+      <a class="text-link" href="https://www.instagram.com/sriveda_handlooms_mangalagiri/" target="_blank" rel="noopener noreferrer">Instagram profile</a>
+    </div>
+  </footer>
+
+  <dialog id="product-dialog" aria-labelledby="detail-title">
+    <div class="dialog-inner">
+      <button class="close-dialog" type="button" aria-label="Close details" autofocus>×</button>
+      <img id="detail-image" alt="" width="504" height="730">
+      <div class="detail-copy">
+        <p class="eyebrow" id="detail-colour"></p>
+        <h2 id="detail-title"></h2>
+        <p id="detail-description"></p>
+        <p class="detail-note">Illustrative style. Ask about similar pieces in the current collection.</p>
+        <button class="button button-primary" type="button" id="detail-enquiry">Prepare an enquiry</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
